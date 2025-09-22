@@ -3,15 +3,15 @@
         <div class="footer-section">
             <div class="brand">PAWAR <span>TRAVELS</span></div>
             <ul class="footer-links">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About Us</a></li>
-                <li><a href="#">Gallery</a></li>
-                <li><a href="#">Blog</a></li>
+                <li><a href="index.php">Home</a></li>
+                <li><a href="about-us.php">About Us</a></li>
+                <li><a href="gallery.php">Gallery</a></li>
+                <li><a href="blog.php">Blog</a></li>
                 <li><a href="#">Faq</a></li>
                 <li><a href="#">Sitemap</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Term and Conditions</a></li>
-                <li><a href="#">Contact Us</a></li>
+                <li><a href="privacy-policy.php">Privacy Policy</a></li>
+                <li><a href="terms.php">Term and Conditions</a></li>
+                <li><a href="contact.php">Contact Us</a></li>
             </ul>
         </div>
 
@@ -73,9 +73,7 @@
 </footer>
 
 <script>
-    // document.getElementById('menuToggle').addEventListener('click', () => {
-    //     document.getElementById('navMenu').classList.toggle('show');
-    // });
+ 
     const carData = [
         { img: 'bootstrap/images/home-img-1.png', date: 'NO.1 PUNE TO MUMBAI AIRPORT CAR | BUS' },
         { img: 'bootstrap/images/home-img-2.png', date: 'BUS HIRE SERVICE IN PUNE' },
@@ -343,18 +341,14 @@ if(prevBtnImg){
 });
 
         document.addEventListener('DOMContentLoaded', function () {
-            // Main tabs functionality
             const tabs = document.querySelectorAll('.tab-major');
 
             tabs.forEach(tab => {
                 tab.addEventListener('click', () => {
-                    // Remove active class from all tabs
                     tabs.forEach(t => t.classList.remove('active'));
 
-                    // Add active class to clicked tab
                     tab.classList.add('active');
 
-                    // Show the corresponding tab content
                     const tabType = tab.getAttribute('data-tab');
                     const tabContents = document.querySelectorAll('.tab-content-new');
 
@@ -366,27 +360,22 @@ if(prevBtnImg){
                 });
             });
 
-            // Detail tabs functionality
             const detailTabs = document.querySelectorAll('.card-detail-tab');
 
             detailTabs.forEach(tab => {
                 tab.addEventListener('click', () => {
                     const parent = tab.closest('.card-inner-body');
 
-                    // Remove active class from all detail tabs in this card
                     parent.querySelectorAll('.card-detail-tab').forEach(t => {
                         t.classList.remove('active');
                     });
 
-                    // Add active class to clicked tab
                     tab.classList.add('active');
 
-                    // Hide all detail content in this card
                     parent.querySelectorAll('.card-detail-content').forEach(content => {
                         content.classList.remove('active');
                     });
 
-                    // Show the selected detail content
                     const detailId = tab.getAttribute('data-detail');
                     document.getElementById(detailId).classList.add('active');
                 });

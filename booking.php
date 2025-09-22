@@ -16,7 +16,7 @@
 
                 </div>
                     <h5>Enter Booking Details / <button class="glaze-btn  btn-booking">Login</button></h5>
-                    <form>
+                    <form >
                         <div class="row g-3 mt-2">
                             <div class="col-md-6">
                                 <input type="text" class="form-control" placeholder="Name">

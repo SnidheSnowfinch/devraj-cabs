@@ -137,7 +137,7 @@ header {
     background: #c72b20;
     color: white !important;
     border: none;
-    padding: 5px 15px;
+    padding: 7px 15px;
     border-radius: 5px;
     cursor: pointer;
 }
@@ -266,7 +266,7 @@ header {
     opacity: 0;
 }
 
-form {
+.form-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 15px;
@@ -2370,3 +2370,142 @@ a{
     color: #3498db;
     margin-bottom: 10px;
   }
+  .contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.contact-form-large {
+    flex: 1;
+    min-width: 300px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #444;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1a6fc4;
+    box-shadow: 0 0 0 2px rgba(26, 111, 196, 0.2);
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.submit-btn {
+    background: #006072;
+    color: white;
+    border: none;
+    padding: 9px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    width: 100%;
+}
+
+
+.contact-info-new {
+    flex: 1;
+    min-width: 300px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.info-icon {
+    background: #e8f2ff;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    color: #1a6fc4;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.info-details h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.info-details p {
+    color: #666;
+}
+
+.map {
+    margin-top: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 250px;
+    background: #e8f2ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #006072;
+    font-weight: 600;
+}
+
+
+
+
+@media (max-width: 768px) {
+ 
+    
+
+    
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+}
+.map iframe {
+width: 100%;
+height: 300px !important;
+border: none;
+border-radius: 8px;
+}

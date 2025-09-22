@@ -30,7 +30,7 @@
             </div>
 
             <div class="tab-content" id="oneway">
-                <form>
+                <form class="form-grid">
                     <select required>
                         <option value="">Select From City</option>
                         <option value="pune">Pune</option>
@@ -54,7 +54,7 @@
             </div>
 
             <div class="tab-content hidden" id="roundtrip">
-                <form>
+                <form class="form-grid">
                     <select required>
                         <option value="">Select From City</option>
                         <option value="pune">Pune</option>
@@ -78,7 +78,7 @@
             </div>
 
             <div class="tab-content hidden" id="multicity">
-                <form>
+                <form class="form-grid">
                     <input type="text" placeholder="Multiple Cities (comma separated)" required />
 
                     <input type="date" placeholder="Start Date" required />
@@ -88,7 +88,7 @@
             </div>
 
             <div class="tab-content hidden" id="local">
-                <form>
+                <form class="form-grid">
                     <input type="text" placeholder="Pick Up Location" required />
 
                     <input type="text" placeholder="Drop Location" required />
