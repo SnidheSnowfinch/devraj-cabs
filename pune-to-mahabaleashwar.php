@@ -15,7 +15,6 @@
 
     <div class="tab-content-new active" id="sedan-content">
         <div class="cards-container">
-            <!-- Sedan Economy Card -->
             <div class="card-inner">
                 <div class="card-inner-header">
                     <h2>1 Day Package</h2>
@@ -79,7 +78,6 @@
                 </div>
             </div>
 
-            <!-- Sedan Premium Card -->
             <div class="card-inner">
                 <div class="card-inner-header">
                     <h2>1 Day Package</h2>
@@ -112,11 +110,11 @@
                     </div>
 
                     <div class="card-detail-tabs">
-                        <div class="card-detail-tab active" data-detail="inclusion-1">Inclusion</div>
-                        <div class="card-detail-tab" data-detail="exclusion-1">Exclusion</div>
+                        <div class="card-detail-tab active" data-detail="inclusion-2">Inclusion</div>
+                        <div class="card-detail-tab" data-detail="exclusion-2">Exclusion</div>
                     </div>
 
-                    <div class="card-detail-content inclusion active" id="inclusion-1">
+                    <div class="card-detail-content inclusion active" id="inclusion-2">
                         <ul>
                             <li>Fuel Charges</li>
                             <li>Toll Taxes</li>
@@ -125,7 +123,7 @@
                         </ul>
                     </div>
 
-                    <div class="card-detail-content exclusion" id="exclusion-1">
+                    <div class="card-detail-content exclusion" id="exclusion-2">
                         <ul>
                             <li>State Taxes</li>
                             <li>Passenger Insurance</li>
@@ -145,7 +143,6 @@
         </div>
     </div>
 
-    <!-- SUV Tab Content -->
     <div class="tab-content-new" id="suv-content">
         <div class="cards-container">
             <div class="card-inner">
@@ -278,8 +275,8 @@
 
     <div class="mt-5">
         <h1 class="mb-5">Pune To Mahabaleshwar Cab Services Outstations</h1>
-        <h3>Pune To Mahabaleshwar Cab Services</h3>
-        <h3>Pune To Mahabaleshwar Taxi Services</h3>
+        <h3 class="sub-texts">Pune To Mahabaleshwar Cab Services</h3>
+        <h3 class="sub-texts">Pune To Mahabaleshwar Taxi Services</h3>
 
     </div>
     <p class="mb-1 mt-3">Pune to Mahabaleshwar Sightseeing Cab Rental</p>

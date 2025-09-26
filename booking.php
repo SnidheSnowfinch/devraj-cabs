@@ -7,7 +7,6 @@
 </div>
 <div class="div-container">
 <div class="row g-4">
-            <!-- Left Column (Form) -->
             <div class="col-lg-8">
                
                 <div class="booking-box">
@@ -77,7 +76,6 @@
                 </div>
             </div>
 
-            <!-- Right Column (Summary) -->
             <div class="col-lg-4">
 
                 <div class="summary-box trip-summary">
