@@ -1,84 +1,67 @@
 <?php include 'includes/header.php' ?>
-<div class="container-blue">
-    <div class="top-text">
-        <h1>Gallery</h1>
-        <p>Home >> Gallery</p>
-    </div>
-</div>
-<div class="div-container pt-0">
-<section class="packages-section mt-0">
-        <h1>Gallery</h1>
 
-        <div class="gallery">
-        <div class="img-card">
-      <div class="img-card-header">
-        Pawar Travels
-      </div>
-      <img src="bootstrap/images/ashvathvinayak.jpg" alt="Car 1">
-      <span class="heart">❤</span>
-    </div>
-    <div class="img-card">
-        <div class="img-card-header">
-          Pawar Travels
-        </div>
-        <img src="bootstrap/images/goa.jpg" alt="Car 1">
-        <span class="heart">❤</span>
-      </div>
-      <div class="img-card">
-        <div class="img-card-header">
-          Pawar Travels
-        </div>
-        <img src="bootstrap/images/mumbai.jpg" alt="Car 1">
-        <span class="heart">❤</span>
-      </div>
-      <div class="img-card">
-        <div class="img-card-header">
-          Pawar Travels
-        </div>
-        <img src="bootstrap/images/bhimashakar.jpg" alt="Car 1">
-        <span class="heart">❤</span>
-      </div>
-      <div class="img-card">
-        <div class="img-card-header">
-          Pawar Travels
-        </div>
-        <img src="bootstrap/images/pandharpur.jpg" alt="Car 1">
-        <span class="heart">❤</span>
-      </div>
-      <div class="img-card">
-        <div class="img-card-header">
-          Pawar Travels
-        </div>
-        <img src="bootstrap/images/mumbai.jpg" alt="Car 1">
-        <span class="heart">❤</span>
-      </div>
-      <div class="img-card">
-        <div class="img-card-header">
-          Pawar Travels
-        </div>
-        <img src="bootstrap/images/ashvathvinayak.jpg" alt="Car 1">
-        <span class="heart">❤</span>
-      </div>
-      <div class="img-card">
-        <div class="img-card-header">
-          Pawar Travels
-        </div>
-        <img src="bootstrap/images/goa.jpg" alt="Car 1">
-        <span class="heart">❤</span>
-      </div>
+<section class="banner-top">
+  <h1>Gallery</h1>
+</section>
 
+<section class="div-container">
+
+
+  <div class="fleets-container">
+
+    <div class="fleets-card">
+      <img src="bootstrap/images/swift.jpg" alt="Swift Dzire">
+    
+    </div>
+
+    <div class="fleets-card">
+      <img src="bootstrap/images/aura.jpg" alt="Aura">
+   
+    </div>
+
+    <div class="fleets-card">
+      <img src="bootstrap/images/toyota.jpg" alt="Aura">
+    
+    </div>
+    <div class="fleets-card">
+      <img src="bootstrap/images/ertica.jpg" alt="Aura">
+    
+    </div>
+
+    <!-- Car 4 -->
+    <div class="fleets-card">
+      <img src="bootstrap/images/innova.jpg" alt="Aura">
+      
+    </div>
+    <div class="fleets-card">
+      <img src="bootstrap/images/kia.jpg" alt="Aura">
+      
+    </div>
+    <div class="fleets-card">
+      <img src="bootstrap/images/innova-cab.jpg" alt="Aura">
+      
+    </div>
+    <div class="fleets-card">
+      <img src="bootstrap/images/fortuner.avif" alt="Aura">
+     
+    </div>
+    <div class="fleets-card">
+      <img src="bootstrap/images/tempo.jpg" alt="Aura">
+      
+    </div>
+    <div class="fleets-card">
+      <img src="bootstrap/images/urbania.jpg" alt="Aura">
+     
+    </div>
+    <div class="fleets-card">
+      <img src="bootstrap/images/mini-bus.webp" alt="Aura">
+      
+    </div>
+    <div class="fleets-card">
+      <img src="bootstrap/images/laxury-bus.jpg" alt="Aura">
+     
 
   </div>
 
-  <div class="modal" id="modal">
-    <span class="close" id="closeBtnImg">&times;</span>
-    <button class="nav-img-btn prev-img" id="prevBtnImg">&#10094;</button>
-    <img id="modalImg" src="" alt="Zoomed Car">
-    <button class="nav-img-btn next-img" id="nextBtnImg">&#10095;</button>
-  </div>
-
-
-    </section>
-
-</div>
+</section>
 <?php include 'includes/footer.php' ?>
