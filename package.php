@@ -26,7 +26,7 @@
             <td data-label="Per KM">12</td>
             <td data-label="Driver Food">Extra</td>
             <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
+            <td data-label="Book Now"><button class="book-btn"><a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">Book Now</a></button></td>
           </tr>
           <tr>
             <td data-label="Bus Name">Tempo Traveller Non A/C</td>
@@ -34,7 +34,7 @@
             <td data-label="Per KM">12</td>
             <td data-label="Driver Food">Extra</td>
             <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
+            <td data-label="Book Now"><button class="book-btn"><a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">Book Now</a></button></td>
           </tr>
           <tr>
             <td data-label="Bus Name">Tempo Traveller Non A/C</td>
@@ -42,7 +42,7 @@
             <td data-label="Per KM">14</td>
             <td data-label="Driver Food">Extra</td>
             <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
+            <td data-label="Book Now"><button class="book-btn"><a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">Book Now</a></button></td>
           </tr>
           <tr>
             <td data-label="Bus Name">A/C Push Back</td>
@@ -50,7 +50,7 @@
             <td data-label="Per KM">17 Seater</td>
             <td data-label="Driver Food">Extra</td>
             <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
+            <td data-label="Book Now"><button class="book-btn"><a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">Book Now</a></button></td>
           </tr>
           <tr>
             <td data-label="Bus Name">A/C Tempo Traveller</td>
@@ -58,7 +58,7 @@
             <td data-label="Per KM">18</td>
             <td data-label="Driver Food">Extra</td>
             <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
+            <td data-label="Book Now"><button class="book-btn"><a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">Book Now</a></button></td>
           </tr>
           <tr>
             <td data-label="Bus Name">Non A/C Tempo Traveller</td>
@@ -66,72 +66,27 @@
             <td data-label="Per KM">18</td>
             <td data-label="Driver Food">Extra</td>
             <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
+            <td data-label="Book Now"><button class="book-btn"><a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">Book Now</a></button></td>
           </tr>
           <tr>
             <td data-label="Bus Name">A/C Bus</td>
-            <td data-label="Seater">27 Seater</td>
+            <td data-label="Seater">25 Seater</td>
             <td data-label="Per KM">22</td>
             <td data-label="Driver Food">Extra</td>
             <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
+            <td data-label="Book Now"><button class="book-btn"><a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">Book Now</a></button></td>
           </tr>
           <tr>
             <td data-label="Bus Name">Non A/C Push Back Bus</td>
-            <td data-label="Seater">27 Seater</td>
+            <td data-label="Seater">25 Seater</td>
             <td data-label="Per KM">ON CALL</td>
             <td data-label="Driver Food">Extra</td>
             <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
+            <td data-label="Book Now"><button class="book-btn"><a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">Book Now</a></button></td>
           </tr>
-          <tr>
-            <td data-label="Bus Name"> A/C Bus </td>
-            <td data-label="Seater">32 Seater</td>
-            <td data-label="Per KM">ON CALL</td>
-            <td data-label="Driver Food">Extra</td>
-            <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
-          </tr>
-          <tr>
-            <td data-label="Bus Name">Non A/C Bus</td>
-            <td data-label="Seater">32 Seater</td>
-            <td data-label="Per KM">ON CALL</td>
-            <td data-label="Driver Food">Extra</td>
-            <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
-          </tr>
-          <tr>
-            <td data-label="Bus Name"> A/C Bus </td>
-            <td data-label="Seater">35 Seater</td>
-            <td data-label="Per KM">ON CALL</td>
-            <td data-label="Driver Food">Extra</td>
-            <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
-          </tr>
-          <tr>
-            <td data-label="Bus Name">Non A/C Bus</td>
-            <td data-label="Seater">35 Seater</td>
-            <td data-label="Per KM">ON CALL</td>
-            <td data-label="Driver Food">Extra</td>
-            <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
-          </tr>
-          <tr>
-            <td data-label="Bus Name"> A/C Bus </td>
-            <td data-label="Seater">45 Seater</td>
-            <td data-label="Per KM">ON CALL</td>
-            <td data-label="Driver Food">Extra</td>
-            <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
-          </tr>
-          <tr>
-            <td data-label="Bus Name">Non A/C Bus</td>
-            <td data-label="Seater">45 Seater</td>
-            <td data-label="Per KM">ON CALL</td>
-            <td data-label="Driver Food">Extra</td>
-            <td data-label="Toll Parking">Extra</td>
-            <td data-label="Book Now"><button class="book-btn">Book Now</button></td>
-          </tr>
+        
+         
+          
         </tbody>
       </table>
     </div>

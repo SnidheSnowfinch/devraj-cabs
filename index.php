@@ -35,42 +35,54 @@
                 <img src="bootstrap/images/shirdi-route.jpg" alt="">
                 <div class="route-title">Shirdi Package</div>
                 <div class="route-footer"><span>Pune to Shirdi cab</span>
-                    <div><button>watsapp</button> <button class="btn-call">Call Now</button></div>
+                    <div><button> <a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">WhatsApp</a></button> <button class="btn-call"> <a href="tel:+919922624357" class="text-light text-decoration-none">
+     Call Now
+  </a></button></div>
                 </div>
             </div>
             <div class="route-card">
                 <img src="bootstrap/images/mahabaleshwar-route.jpg" alt="">
                 <div class="route-title">Mahabaleshwar Package</div>
                 <div class="route-footer"><span>Pune to Mahabaleshwar cab</span>
-                    <div><button>watsapp</button> <button class="btn-call">Call Now</button></div>
+                <div><button> <a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">WhatsApp</a></button> <button class="btn-call"> <a href="tel:+919922624357" class="text-light text-decoration-none">
+     Call Now
+  </a></button></div>
                 </div>
             </div>
             <div class="route-card">
                 <img src="bootstrap/images/lonavala.jpg" alt="">
                 <div class="route-title">LONAVALA Package</div>
                 <div class="route-footer"><span>Pune to Lonovala cab</span>
-                    <div><button>watsapp</button> <button class="btn-call">Call Now</button></div>
+                <div><button> <a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">WhatsApp</a></button> <button class="btn-call"> <a href="tel:+919922624357" class="text-light text-decoration-none">
+     Call Now
+  </a></button></div>
                 </div>
             </div>
             <div class="route-card">
                 <img src="bootstrap/images/kolhapur.jpg" alt="">
                 <div class="route-title">Kolhapur Package</div>
                 <div class="route-footer"><span>Pune to Kolhapur cab</span>
-                    <div><button>watsapp</button> <button class="btn-call">Call Now</button></div>
+                <div><button> <a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">WhatsApp</a></button> <button class="btn-call"> <a href="tel:+919922624357" class="text-light text-decoration-none">
+     Call Now
+  </a></button></div>
                 </div>
             </div>
             <div class="route-card">
                 <img src="bootstrap/images/Bhimashankar.jpg" alt="">
                 <div class="route-title">Bhimashankar Package</div>
                 <div class="route-footer"><span>Pune to Bhimashankar cab</span>
-                    <div><button>watsapp</button> <button class="btn-call">Call Now</button></div>
+                <div><button> <a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">WhatsApp</a></button> <button class="btn-call"> <a href="tel:+919922624357" class="text-light text-decoration-none">
+     Call Now
+  </a></button></div>
                 </div>
             </div>
             <div class="route-card">
                 <img src="bootstrap/images/nashik.jpg" alt="">
                 <div class="route-title">Nashik Package</div>
                 <div class="route-footer"><span>Pune to Nashik Cab</span>
-                    <div><button>watsapp</button> <button class="btn-call">Call Now</button></div>
+                <div><button> <a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none">WhatsApp</a></button> <button class="btn-call"> <a href="tel:+919922624357" class="text-light text-decoration-none">
+     Call Now
+  </a></button></div>
                 </div>
             </div>
         </div>

@@ -43,10 +43,10 @@
         <h2>Frequently Asked Questions (FAQs)</h2>
         <p><strong>Q:</strong> What is the fare of 13 seater tempo traveller on rent in Pune?</p>
         <p><strong>A:</strong> Devraj Traves provides 13 seater tempo traveller on rent in Pune at Rs. 26 per km for for
-          AC bus <a href="">Book Now</a></p>
+          AC bus <a href="https://wa.me/919922624357">Book Now</a></p>
         <p><strong>Q:</strong>What is the cost of rent for 13 seater Tempo traveller for local travel in pune ?</p>
         <p><strong>A:</strong>The rent of a 13 seater tempo traveller on rent in Pune for local city tour starts at INR
-          5100 for 4 hrs 35 kms trip. and Rs. 8100 for a package of 8 hrs 80 kms trip. <a href="">Book Now</a></p>
+          5100 for 4 hrs 35 kms trip. and Rs. 8100 for a package of 8 hrs 80 kms trip. <a href="https://wa.me/919922624357">Book Now</a></p>
         <p><strong>Q:</strong>What is the cost/fare of 13 seater tempo traveller on rent in Pune for pune to
           Mahabaleshwar tour ?</p>
         <p><strong>A:</strong>The fare of 13 seater tempo traveller on rent in Pune starts with Rs. 26 per KM for Pune
@@ -61,7 +61,7 @@
             <div><i class="fa-solid fa-indian-rupee-sign"></i> 25/km</div>
           </div>
           <div class="bus-details">13 SEATER TEMPO TRAVELLER A/C</div>
-          <a href="" target="_blank" class="book-btn-card"><i class="fa-brands fa-whatsapp"></i> Book Now</a>
+          <a href="https://wa.me/919922624357"  target="_blank" class="book-btn-card"><i class="fa-brands fa-whatsapp"></i> Book Now</a>
         </div>
     
         <div class="bus-card">
@@ -71,7 +71,7 @@
             <div><i class="fa-solid fa-indian-rupee-sign"></i> 22/km</div>
           </div>
           <div class="bus-details">13 SEATER TEMPO TRAVELLER NON A/C</div>
-          <a href="" target="_blank" class="book-btn-card"><i class="fa-brands fa-whatsapp"></i> Book Now</a>
+          <a href="https://wa.me/919922624357" target="_blank" class="book-btn-card"><i class="fa-brands fa-whatsapp"></i> Book Now</a>
         </div>
     
         <div class="bus-card">
@@ -81,7 +81,7 @@
             <div><i class="fa-solid fa-indian-rupee-sign"></i> 28/km</div>
           </div>
           <div class="bus-details">13 SEATER TEMPO TRAVELLER A/C</div>
-          <a href="" target="_blank" class="book-btn-card"><i class="fa-brands fa-whatsapp"></i> Book Now</a>
+          <a href="https://wa.me/919922624357" target="_blank" class="book-btn-card"><i class="fa-brands fa-whatsapp"></i> Book Now</a>
         </div>
     
         <div class="bus-card">
@@ -91,7 +91,7 @@
             <div><i class="fa-solid fa-indian-rupee-sign"></i> 25/km</div>
           </div>
           <div class="bus-details">13 SEATER TEMPO TRAVELLER NON A/C</div>
-          <a href="" target="_blank" class="book-btn-card"><i class="fa-brands fa-whatsapp"></i> Book Now</a>
+          <a href="https://wa.me/919922624357" target="_blank" class="book-btn-card"><i class="fa-brands fa-whatsapp"></i> Book Now</a>
         </div>
       </div>
 
@@ -100,18 +100,19 @@
     <div class="sidebar-package">
       <h3>DEVRAJ TRAVELS BUS SERVICES</h3>
       <ul>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">20 seater Traveller on rent in Pune</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">17 seater bus on rent</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">26 seater Tempo traveller on rent</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">22 seater bus Hire in Pune</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">Bus Rental for Corporate Events</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">32 seater bus on rent</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">13 seater Traveller on rent in Pune</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">40 seater bus on rent</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">45 seater Tempo traveller on rent</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">35 seater bus Hire in Pune</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">Bus Rental for Marriages</a></li>
-        <li><i class="fa-solid fa-bus"></i> <a href="#">32 seater bus on rent</a></li>
+        <li><i class="fa-solid fa-bus"></i> <a href="13-seater-tempotraveller-hire-in-pune.php">13 Seater Tempo Traveller On Rent In Pune</a></li>
+        <li><i class="fa-solid fa-bus"></i> <a href="17-seater-tempotraveller-hire-in-pune.php">17 Seater Tempo Traveller On Rent In Pune</a></li>
+        <li><i class="fa-solid fa-bus"></i> <a href="20-seater-tempotraveller-hire-in-pune.php">20 Seater Tempo Traveller On Rent In Pune</a></li>
+        <li><i class="fa-solid fa-bus"></i> <a href="25-seater-tempotraveller-hire-in-pune.php">25 Seater Tempo Traveller On Rent In Pune</a></li>
+        <li><i class="fa-solid fa-bus"></i> <a href="force-urbania-on-rent.php">Force urbania on rent in pune</a></li>
+        <li><i class="fa-solid fa-bus"></i> <a href="45-seater-bus-on-rent-in-pune.php">45 Seater Bus on Rent in Pune In Pune</a></li>
+        <li><i class="fa-solid fa-bus"></i> <a href="50-Seater-Bus-Rent-in-Pune.php">50 Seater Bus on Rent in Pune In Pune</a></li>
+        <li><i class="fa-solid fa-bus"></i> <a href="car-rental-service-in-pune.php"> Car Rental Service In Pune</a></li>
+                    <li><i class="fa-solid fa-bus"></i> <a href="pune-to-mumbai-cab.php"> Pune To Mumbai Cab</a></li>
+                    <li><i class="fa-solid fa-bus"></i><a href="pune-to-kolhapur-tempo-traveller.php"> Pune to Kolhapur Tempo Traveller</a></li>
+                    <li><i class="fa-solid fa-bus"></i><a href="Pune-to-Alibaug-Tempo-Traveller.php"> Pune to Alibaug Tempo Traveller</a></li>
+
+
       </ul>
     </div>
   </div>

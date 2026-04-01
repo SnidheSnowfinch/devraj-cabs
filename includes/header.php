@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mauli Cabs</title>
+    <title>Devraj Cabs</title>
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
     <link rel="stylesheet" href="bootstrap/style.css">
 
@@ -47,14 +47,19 @@
       <div class="dropdown">
         <a href="#">Our Routes<i class="fa-solid fa-caret-down ms-2"></i></a>
         <div class="dropdown-menu">
-          <a href="#">Pune to Shirdi Bus Hire</a>
-          <a href="#">Bus hire for Corporate</a>
-          <a href="#" style="font-weight:600;">Bus hire for Pune to Mahabaleshwar</a>
-          <a href="#">Bus hire in Pune</a>
-          <a href="#">Mini Bus hire in Pune</a>
-          <a href="#">Bus hire in Pune</a>
-          <a href="#">Mini Bus hire in Pune</a>
-          <a href="#">17 Seater bus hire in Pune</a>
+          <a href="13-seater-tempotraveller-hire-in-pune.php">13 Seater Tempo Traveller On Rent In Pune </a>
+          <a href="17-seater-tempotraveller-hire-in-pune.php">17 Seater Tempo Traveller On Rent In Pune</a>
+          <a href="20-seater-tempotraveller-hire-in-pune.php" style="font-weight:600;">20 Seater Tempo Traveller On Rent In Pune</a>
+          <a href="25-seater-tempotraveller-hire-in-pune.php">25 Seater Tempo Traveller On Rent In Pune</a>
+          <a href="force-urbania-on-rent.php">Force urbania on rent in pune</a>
+          <a href="45-seater-bus-on-rent-in-pune.php">45 Seater Bus Rental in Pune</a>
+          <a href="50-Seater-Bus-Rent-in-Pune.php">50 Seater Bus Rental in Pune</a>
+         <a href="car-rental-service-in-pune.php"> Car Rental Service In Pune</a>
+         <a href="pune-to-mumbai-cab.php"> Pune To Mumbai Cab</a>
+          <a href="pune-to-kolhapur-tempo-traveller.php"> Pune to Kolhapur Tempo Traveller</a>
+          <a href="Pune-to-Alibaug-Tempo-Traveller.php"> Pune to Alibaug Tempo Traveller</a>
+
+         
         </div>
       </div>
       <a href="our-fleet.php">Our Fleet</a>

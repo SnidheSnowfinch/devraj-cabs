@@ -27,13 +27,13 @@
                 <div class="text-details">
                     <p class="email-text">booking@Devrajtravels.com</p>
                     <p class="phone-text">+91 9922624357</p>
-                    <p class="phone-text">+91 9922624357</p>
+                  
                 </div>
             </div>
         </div>
 
         <div class="contact-item-footer booking-button-section">
-            <a href="#" class="booking-button">BOOKING NOW</a>
+            <a href="https://wa.me/919922624357" target="_blank" class="text-light text-decoration-none booking-button">BOOKING NOW</a>
         </div>
 
     </div>
@@ -53,7 +53,7 @@
                     <i class="fas fa-envelope"></i>
                     <div class="contact-details">
                         <h4>Email</h4>
-                        <p>booking@devnajtravels.com</p>
+                        <p>booking@Devrajtravels.com</p>
                     </div>
                 </div>
                 <div class="contact-item call-us-numbers">
@@ -61,7 +61,7 @@
                     <div class="contact-details">
                         <h4>Call Us</h4>
                         <p>+91 9922624357</p>
-                        <p>+91 9922624357</p>
+                       
                     </div>
                 </div>
             </div>
@@ -69,40 +69,37 @@
             <div class="footer-section routes">
                 <h3 class="section-title">Services</h3>
                 <ul>
-                    <li><a href=""><i class="fas fa-car"></i> 20 seater Traveller on rent in Pune</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> 26 seater Tempo traveller on rent</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> 22 Seater bus hire in Pune</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> Bus Rental For Corporate Events</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> Bus Hire for Devkund</a></li>
+                    <li><a href="13-seater-tempotraveller-hire-in-pune.php"><i class="fas fa-car"></i> 13 Seater Tempo Traveller On Rent In Pune</a></li>
+                    <li><a href="17-seater-tempotraveller-hire-in-pune.php"><i class="fas fa-car"></i> 17 Seater Tempo Traveller On Rent In Pune</a></li>
+                    <li><a href="45-seater-bus-on-rent-in-pune.php"><i class="fas fa-car"></i> 45 Seater Bus on Rent in Pune In Pune</a></li>
+                    <li><a href="50-Seater-Bus-Rent-in-Pune.php"><i class="fas fa-car"></i> 50 Seater Bus on Rent in Pune In Pune</a></li>
+                    <li><a href="pune-to-kolhapur-tempo-traveller.php"><i class="fas fa-car"></i> Pune to Kolhapur Tempo Traveller</a></li>
+                    <li><a href="Pune-to-Alibaug-Tempo-Traveller.php"><i class="fas fa-car"></i> Pune to Alibaug Tempo Traveller</a></li>
+
+
+                 
                 </ul>
             </div>
 
             <div class="footer-section routes">
                 <h3 class="section-title">Services</h3> <ul>
-                    <li><a href=""><i class="fas fa-car"></i> 32 seater bus on rent</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> 35 seater bus on rent</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> 13 seater traveller on rent in Pune</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> Bus Rental For Wedding</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> Pune to Shirdi Bus hire</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> Bus Hire for Asthavinayak Darshan</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> Bus hire for Akkalkot</a></li>
+                    
+                    <li><a href="20-seater-tempotraveller-hire-in-pune.php"><i class="fas fa-car"></i> 20 Seater Tempo Traveller On Rent In Pune</a></li>
+                    <li><a href="25-seater-tempotraveller-hire-in-pune.php"><i class="fas fa-car"></i> 25 Seater Tempo Traveller On Rent In Pune</a></li>
+                    <li><a href="force-urbania-on-rent.php"><i class="fas fa-car"></i> Force urbania on rent in pune</a></li>
+                    <li><a href="pune-to-mumbai-cab.php"><i class="fas fa-car"></i> Pune To Mumbai Cab</a></li>
+                    <li><a href="car-rental-service-in-pune.php"><i class="fas fa-car"></i> Car Rental Service In Pune</a></li>
+
+
+
                 </ul>
             </div>
 
-            <div class="footer-section routes right-most-column">
-                <h3 class="section-title">Services</h3>
-                <ul>
-                    <li><a href=""><i class="fas fa-car"></i> 45 seater bus on rent in Pune</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> 40 seater bus on rent</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> Tempo Traveller on rent in Pune</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> 32 seater bus on rent</a></li>
-                    <li><a href=""><i class="fas fa-car"></i> 17 seater Traveller on rent in Pune</a></li>
-                </ul>
-            </div>
+          
 
         </div>
-        <a href="#" class="float-button phone"><i class="fas fa-phone-alt"></i></a>
-<a href="#" class="float-button whatsapp"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:+919922624357" class="float-button phone"><i class="fas fa-phone-alt"></i></a>
+<a  href="https://wa.me/919922624357" class="float-button whatsapp"><i class="fab fa-whatsapp"></i></a>
 
     </footer>
     <script>
